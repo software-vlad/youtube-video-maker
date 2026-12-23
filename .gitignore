@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node / build artifacts
+node_modules/
+dist/
+build/
+.expo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media outputs / generated assets
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.aae
+.part
+silent.mp4
+audio.wav
+
+# Secrets — never track
+credentials.json
+proton-recovery-phrase.pdf
+*.env
+.env
+secrets*
+*.key
+*.pem
+*.pfx
